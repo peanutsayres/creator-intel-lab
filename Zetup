@@ -1,0 +1,48 @@
+creator-intelligence-lab/
+│
+├── infra/                     # VM, Docker, server, future T7610/R820 configs
+│   ├── vm_setup/
+│   ├── docker/
+│   └── readme.md
+│
+├── scrapers/                  # All scraping scripts
+│   ├── dailymail.py
+│   ├── yahoo.py
+│   ├── msn.py
+│   ├── reddit.py
+│   └── youtube.py
+│
+├── data/
+│   ├── raw/                   # Unprocessed JSONL scraped data
+│   │   ├── news/
+│   │   ├── comments/
+│   │   └── social/
+│   ├── processed/             # Cleaned, standardized JSON
+│   └── schema.md              # Official data schema
+│
+├── prompts/                   # AOTIS + Outrage Engine prompt library
+│   ├── daily_outrage_radar.md
+│   ├── weekly_intel_brief.md
+│   ├── creator_engine_diagnostic.md
+│   ├── identity_archetypes.md
+│   ├── narrative_frames.md
+│   └── gravity_nodes_v1.json
+│
+├── reports/
+│   ├── daily/
+│   ├── weekly/
+│   ├── creators/
+│   └── templates/
+│
+├── tools/
+│   ├── combine_json.py
+│   ├── run_prompts.md
+│   └── pdf_generation/
+│
+├── docs/
+│   ├── architecture_diagram.md
+│   ├── scraping_architecture.md
+│   ├── creator_workflow.md
+│   └── readme.md
+│
+└── readme.md
